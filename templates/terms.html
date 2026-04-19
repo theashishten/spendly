@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="terms-hero">
+    <div class="terms-hero-inner">
+        <div class="hero-badge">Legal</div>
+        <h1 class="terms-title">Terms &amp; Conditions</h1>
+        <p class="terms-subtitle">
+            Please read these terms carefully before using Spendly.
+            By using the service, you agree to be bound by them.
+        </p>
+        <span class="terms-date">Last updated: April 19, 2026</span>
+    </div>
+</section>
+
+<section class="terms-grid-section">
+    <div class="terms-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3 class="feature-title">Acceptance of Terms</h3>
+            <p class="feature-body">By accessing or using Spendly, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the Service.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3 class="feature-title">Use of Service</h3>
+            <p class="feature-body">Spendly is a personal expense tracker for individual use. You agree to use it lawfully and are responsible for maintaining the confidentiality of your account credentials.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3 class="feature-title">User Data</h3>
+            <p class="feature-body">You retain ownership of all data you enter. We store it solely to provide the Service and never sell it to third parties. You may delete your account and data at any time.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">04</div>
+            <h3 class="feature-title">Limitations of Liability</h3>
+            <p class="feature-body">Spendly is provided "as is" without warranties of any kind. We are not liable for indirect, incidental, or consequential damages arising from your use of the Service.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">05</div>
+            <h3 class="feature-title">Changes to Terms</h3>
+            <p class="feature-body">We may update these Terms at any time. The "Last updated" date above reflects the latest revision. Continued use of the Service constitutes acceptance of any changes.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">06</div>
+            <h3 class="feature-title">Contact</h3>
+            <p class="feature-body">Questions about these Terms? Reach us through the app and we'll be happy to help clarify anything.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="terms-back">
+    <a href="{{ url_for('landing') }}" class="btn-ghost">← Back to home</a>
+</section>
+
+{% endblock %}
